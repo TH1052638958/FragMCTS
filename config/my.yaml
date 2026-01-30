@@ -7,7 +7,7 @@ basic:
   output_dir: result1
   token: model/tokens.pkl
 plantform_url: https://api.deepseek.com/v1
-api_key: sk-bc43690bf4c943eba376f73c238fe8f0
+api_key: xxx
 model_engine: deepseek-chat
 temperature: 0.9
 init_smiles_file: init.csv
