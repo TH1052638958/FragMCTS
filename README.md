@@ -12,9 +12,14 @@ For full methodological details, please refer to the paper:
 > Hao Tuo.
 > *AAAI 2027* · [Paper Link]
 
-![FragMCTS Overview](Fig1_new.png)
-![FragMCTS Overview](Fig2_new_1.png)
 
+<p align="center">
+  <img src="Fig1_new.png" alt="FragMCTS Overview" width="50%">
+</p>
+
+<p align="center">
+  <img src="Fig2_new_1.png" alt="FragMCTS Overview" width="100%">
+</p>
 ---
 
 ## News
