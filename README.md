@@ -12,7 +12,8 @@ For full methodological details, please refer to the paper:
 > Hao Tuo.
 > *AAAI 2027* · [Paper Link]
 
-![FragMCTS Overview](photo/apo2mol_overview.png)
+![FragMCTS Overview](Fig1_new.png)
+![FragMCTS Overview](Fig2_new_1.png)
 
 ---
 
