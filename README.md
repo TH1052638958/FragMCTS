@@ -5,11 +5,11 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License"></a>
 </p>
 
-**FragMCTS** is a LLM based framework for Multi-objective molecule generation
+**FragMCTS** is a fragment-based multi-objective molecule generation framework that couples Pareto-aware Monte Carlo Tree Search with LLM-based molecular sampling.
 
 For full methodological details, please refer to the paper:
 > **FragMCTS: Fragment-Constrained LLM Sampling Guided by MCTS for Multi-Objective Molecule Generation**
-> Hao Tuo.
+> Hao Tuo, Xuanning Hu, Xueyan Liu, Bo Yang.
 > *AAAI 2027* · [Paper Link]
 
 
@@ -27,7 +27,37 @@ For full methodological details, please refer to the paper:
 | Date | Update |
 |------|--------|
 | 2026-12 | Code released on GitHub |
-| 2026-12 | Apo2Mol accepted at **AAAI 2026** |
+| 2026-12 | Apo2Mol accepted at **AAAI 2027** |
 
 ---
+
+## 1. Environment Setup
+
+
+
+```
+conda env create --name MCTS_MO --file=environment.yml
+conda activate MCTS_MO
+```
+
+---
+
+## 2. Prepare the reward function
+
+Save your multi reward functions in one python file in ~/reward/
+
+
+
+## 3. Prepare the config 
+
+Fill the plantform_url , api_key, model_engine, temperature with your LLM API plantform settings;
+Fill the n_jobs with the numbers of your objections;
+File the reward.module with your reward function script name.
+
+
+## 4. Run
+```
+python run.py --config #your config file# --output-dir #exp dir# 
+```
+
 
