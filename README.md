@@ -27,7 +27,7 @@ For full methodological details, please refer to the paper:
 | Date | Update |
 |------|--------|
 | 2026-12 | Code released on GitHub |
-| 2026-12 | Apo2Mol accepted at **AAAI 2027** |
+| 2026-12 | FragMCTS accepted at **AAAI 2027** |
 
 ---
 
